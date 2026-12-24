@@ -1,4 +1,13 @@
-(function register.blocks.Motion() {
+(function () {
   'use strict';
-  // Your code goes here
+    // Register the blocks
+     const register = {
+      blocks: {
+         Motion: function () {
+             console.log("Moving...");
+         }
+      }
+   };
+
+    register.blocks.Motion();
 })();
