@@ -24,4 +24,8 @@
   };
 
   register.blocks.Motion();
+
+    const @motion = {
+      
+       }
 })();
